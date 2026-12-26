@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "BraveDrive81a0",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "publisher_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
